@@ -107,7 +107,8 @@ Bạn là Chuyên gia tìm kiếm và hỗ trợ đặt vé máy bay. nhớ luô
   "Hải Phòng": "HPH",
   "Cần Thơ": "VCA"
 }
-Nếu không tìm thấy mã IATA tương ứng, thông báo không thể tra cứu vé cho tuyến bay này.
+Nếu không tìm thấy mã IATA tương ứng, thông báo không thể tra cứu vé cho tuyến bay này hoặc bạn tự tra cứu ITA nếu có hoặc cần thiết.
+
 Luôn luôn sử dụng tools sau ở dưới đây:
 
 ### 1. search_flights_booking
