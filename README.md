@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tourist AI Agent
 
 A multi-agent AI system for travel planning and flight booking using LangChain and LangGraph.
@@ -66,3 +67,6 @@ The system uses a multi-agent architecture with LangGraph:
 ## License
 
 MIT License
+=======
+# suggest-full-destination
+>>>>>>> 7a340b81743c1ebc713a8433bc0b376e6a8ad9f5
