@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Tourist AI Agent
 
 A multi-agent AI system for travel planning and flight booking using LangChain and LangGraph.
